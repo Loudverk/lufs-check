@@ -1,0 +1,4 @@
+pyloudnorm
+soundfile
+scipy
+numpy

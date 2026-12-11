@@ -1,0 +1,10 @@
+platform,mode,target_lufs_integrated,true_peak_recommendation_dbtp,turns_quiet_tracks_up,normalization_scope,source_type,source_url,checked
+Spotify,Normal (default),-14,-1 (or -2 if master is louder than -14 LUFS),Yes (keeps 1 dB headroom for lossy encoding),Track or album,Official (Spotify for Artists),https://support.spotify.com/us/artists/article/loudness-normalization/,2026-12-11
+Spotify,Loud,-11,-1 (limiter engages),Yes,Track or album,Official (Spotify for Artists),https://support.spotify.com/us/artists/article/loudness-normalization/,2026-12-11
+Spotify,Quiet,-19,-1,Yes,Track or album,Official (Spotify for Artists),https://support.spotify.com/us/artists/article/loudness-normalization/,2026-12-11
+Apple Music,Sound Check,-16,-1,Reported differently by sources,Track and album,Reported by industry (Apple publishes no music spec page),https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026,2026-12-11
+YouTube,Default,-14,-1,Reported differently by sources,Track,Reported by industry,https://blog.landr.com/lufs-loudness-metering,2026-12-11
+TIDAL,Default,-14,-1,Not published,Album-aware,Observed (TIDAL publishes no number),https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026,2026-12-11
+Amazon Music,Loudness Normalization toggle,-14 (approx.),-1,Not published,Track,Observed (Amazon publishes no number),https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026,2026-12-11
+Deezer,Normalize audio toggle,-15 (approx.),-1,Not published,Track,Observed (Deezer publishes no number),https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026,2026-12-11
+AES TD1008,Music recommendation,-16,-1,Not applicable,Track,Recommendation (AES TD1008),https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026,2026-12-11
