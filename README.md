@@ -7,6 +7,8 @@ A small command-line tool that measures the loudness of a finished song and show
 - **Loudness range** in LU
 - **Per-platform change**: how many dB Spotify, Apple Music, YouTube, TIDAL, Amazon Music and Deezer will turn your track up or down
 
+**Try it in your browser, no install:** [LUFS meter for streaming on Hugging Face](https://huggingface.co/spaces/Loudverk/lufs-meter)
+
 ## Install
 
 ```bash
